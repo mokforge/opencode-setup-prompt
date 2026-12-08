@@ -39,7 +39,7 @@ repos:
       - id: yamllint
         files: \.(ya?ml)$
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.10.1
+    rev: v3.10.2
     hooks:
       - id: prettier
         name: prettier (check Markdown)
